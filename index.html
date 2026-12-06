@@ -1,0 +1,843 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Mehdiya ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --background: #100c0e;
+  --panel: #1c1417;
+  --burgundy: #54232e;
+  --gold: #d9ad91;
+  --cream: #f3e5d9;
+  --muted: #c6aaa0;
+  --border: rgba(217,173,145,.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at top, #29171d, transparent 55%),
+    var(--background);
+  color: var(--cream);
+  font-family: "Playfair Display", Georgia, serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: .18;
+  background-image: radial-gradient(#eac7ae 1px, transparent 1px);
+  background-size: 85px 85px;
+  z-index: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* OPENING SCREEN */
+
+#opening {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 18px;
+  position: relative;
+  background:
+    radial-gradient(ellipse at center, #51242e 0%, #160f12 65%, #0c090a 100%);
+}
+
+.opening-content {
+  width: min(650px, 100%);
+  position: relative;
+  z-index: 1;
+}
+
+.decoration {
+  color: var(--gold);
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.opening-content h1 {
+  font-size: clamp(40px, 8vw, 75px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.15;
+  margin: 0 0 12px;
+}
+
+.opening-content h2 {
+  font-family: "Caveat", cursive;
+  font-size: clamp(34px, 7vw, 58px);
+  color: var(--gold);
+  font-weight: 600;
+  margin: 8px 0 22px;
+}
+
+.opening-content p {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.divider {
+  width: 100px;
+  height: 1px;
+  background: var(--gold);
+  margin: 22px auto;
+  opacity: .7;
+}
+
+.open-button {
+  margin-top: 25px;
+  padding: 13px 48px;
+  border: 1px solid var(--gold);
+  border-radius: 40px;
+  color: var(--cream);
+  background: rgba(70,28,38,.55);
+  cursor: pointer;
+  font-size: 20px;
+  box-shadow: 0 0 24px rgba(217,173,145,.15);
+  transition: .25s;
+}
+
+.open-button:hover {
+  background: var(--burgundy);
+  box-shadow: 0 0 30px rgba(217,173,145,.3);
+  transform: translateY(-2px);
+}
+
+/* MAIN WEBSITE */
+
+#mainSite {
+  display: none;
+  position: relative;
+  z-index: 1;
+}
+
+section {
+  width: min(1100px, 92%);
+  margin: auto;
+  padding: 55px 0;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--gold);
+  font-family: "Caveat", cursive;
+  font-size: clamp(32px, 5vw, 46px);
+  font-weight: 600;
+  margin: 0 0 28px;
+}
+
+/* BACKGROUND SONG STATUS */
+
+.song-status {
+  text-align: center;
+  color: var(--muted);
+  font-style: italic;
+  font-size: 14px;
+  padding: 25px 10px 0;
+}
+
+/* BIRTHDAY LETTER */
+
+.letter-card {
+  max-width: 850px;
+  margin: auto;
+  padding: clamp(24px, 5vw, 48px);
+  background: linear-gradient(145deg, #2b191d, #161012);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(0,0,0,.25);
+}
+
+.letter-card h2 {
+  font-family: "Caveat", cursive;
+  color: var(--gold);
+  font-size: 38px;
+  font-weight: 600;
+  margin: 0 0 18px;
+}
+
+.letter-card p {
+  color: #eadbd2;
+  line-height: 1.95;
+  font-size: 16px;
+  margin: 0 0 17px;
+}
+
+.signature {
+  text-align: right;
+  color: var(--gold) !important;
+  font-family: "Caveat", cursive;
+  font-size: 28px !important;
+}
+
+/* PHOTO GALLERY */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px 24px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.photo-card {
+  background: #eee4da;
+  padding: 10px 10px 14px;
+  color: #27191a;
+  box-shadow: 0 12px 28px rgba(0,0,0,.35);
+  cursor: pointer;
+  transition: transform .25s;
+}
+
+.photo-card:nth-child(even) {
+  transform: rotate(2deg);
+}
+
+.photo-card:nth-child(odd) {
+  transform: rotate(-2deg);
+}
+
+.photo-card:hover {
+  transform: rotate(0) scale(1.025);
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  background: #cbb9ad;
+}
+
+.photo-caption {
+  text-align: center;
+  font-family: "Caveat", cursive;
+  font-size: 23px;
+  padding-top: 9px;
+}
+
+/* THE SINGLE COUNTER */
+
+.counter-card {
+  max-width: 900px;
+  margin: auto;
+  padding: 26px 18px;
+  background: linear-gradient(145deg, #241619, #130f10);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0,0,0,.2);
+}
+
+.counter-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.time-box {
+  text-align: center;
+  background: rgba(255,255,255,.025);
+  border: 1px solid rgba(217,173,145,.2);
+  border-radius: 12px;
+  padding: 16px 5px;
+}
+
+.time-label {
+  color: var(--muted);
+  font-size: 13px;
+  display: block;
+  margin-bottom: 9px;
+}
+
+.time-number {
+  color: var(--cream);
+  font-size: clamp(22px, 4vw, 32px);
+  font-weight: 600;
+  display: block;
+  font-variant-numeric: tabular-nums;
+}
+
+.counter-note {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 18px;
+}
+
+/* VOICE MESSAGE */
+
+.voice-card {
+  max-width: 650px;
+  margin: auto;
+  padding: 30px 22px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  text-align: center;
+}
+
+.voice-card h3 {
+  color: var(--gold);
+  font-weight: 400;
+  font-family: "Caveat", cursive;
+  font-size: 32px;
+  margin: 0;
+}
+
+.voice-card p {
+  color: var(--muted);
+  margin: 12px 0 22px;
+}
+
+.voice-card audio {
+  width: 100%;
+  max-width: 480px;
+}
+
+/* CLOSING MESSAGE */
+
+.closing {
+  text-align: center;
+  padding: 65px 20px 85px;
+  background: linear-gradient(transparent, rgba(76,30,41,.35));
+}
+
+.closing h2 {
+  color: var(--gold);
+  font-family: "Caveat", cursive;
+  font-size: clamp(36px, 7vw, 55px);
+  font-weight: 600;
+  margin: 0 0 15px;
+}
+
+.closing p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  color: #8d716d;
+  font-size: 12px;
+  padding: 18px;
+}
+
+/* PHOTO ENLARGEMENT */
+
+#photoViewer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: rgba(0,0,0,.94);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  cursor: pointer;
+}
+
+#photoViewer img {
+  max-width: 95%;
+  max-height: 85vh;
+  object-fit: contain;
+  border: 8px solid #eee4da;
+  box-shadow: 0 10px 40px #000;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 560px) {
+  section {
+    padding: 42px 0;
+  }
+
+  .gallery {
+    gap: 18px 12px;
+  }
+
+  .photo-card {
+    padding: 7px 7px 10px;
+  }
+
+  .photo-caption {
+    font-size: 19px;
+  }
+
+  .counter-grid {
+    gap: 5px;
+  }
+
+  .time-box {
+    padding: 12px 2px;
+  }
+
+  .time-label {
+    font-size: 10px;
+  }
+
+  .time-number {
+    font-size: 19px;
+  }
+
+  .letter-card p {
+    font-size: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =================================
+     1. OPENING SCREEN
+================================== -->
+
+<div id="opening">
+  <div class="opening-content">
+
+    <div class="decoration">✦ ♡ ✦</div>
+
+    <h1>Happy Birthday</h1>
+
+    <h2>Mehdiya Rahman Lashkar</h2>
+
+    <div class="divider"></div>
+
+    <p>
+      Today is very special because<br>
+      it's the day you were born.
+    </p>
+
+    <button class="open-button" onclick="openWebsite()">
+      Open ♡
+    </button>
+
+    <p style="font-size:12px; margin-top:28px;">
+      A little surprise made just for you
+    </p>
+
+  </div>
+</div>
+
+
+<!-- =================================
+     2. MAIN WEBSITE
+================================== -->
+
+<main id="mainSite">
+
+  <!-- Background song: no visible player -->
+
+  <audio id="backgroundSong" src="song.mp3" loop preload="auto"></audio>
+
+  <div class="song-status" id="songStatus">
+    ♫ Your special song is playing ♫
+  </div>
+
+
+  <!-- =================================
+       3. PERSONAL BIRTHDAY MESSAGE
+  ================================== -->
+
+  <section id="message">
+
+    <div class="letter-card">
+
+      <h2>Dear Madam Ji,</h2>
+
+      <p>
+        Today is all about you, and I hope you know how special this day is.
+        Some people enter our lives and make ordinary moments feel a little
+        more meaningful. You are one of those people. Your presence brings
+        happiness, your words can make a difficult day feel easier, and your
+        smile has a way of making everything seem brighter.
+      </p>
+
+      <p>
+        I want you to know that you are genuinely one of the most wonderful
+        people. You are kind, thoughtful, talented and unique in your own way.
+        There is so much about you that deserves to be appreciated, even the
+        little things you might not notice about yourself.
+      </p>
+
+      <p>
+        On your birthday, I wish you endless happiness, good health, peace
+        and success. I hope every dream you carry in your heart gets a chance
+        to come true. May you always find reasons to smile, people who value
+        you, and beautiful moments that become memories you never want to
+        forget.
+      </p>
+
+      <p>
+        Thank you for being yourself and for bringing so much happiness into
+        my life. No matter how many birthdays pass, I hope each new year
+        brings you something even more beautiful than the last. You deserve
+        kindness, respect, laughter and all the good things life has to offer.
+      </p>
+
+      <p>
+        So today, forget your worries for a little while and enjoy your day.
+        Keep smiling, keep being the wonderful person you are, and never
+        forget how much you are appreciated.
+      </p>
+
+      <p>
+        Happy Birthday, Madam Ji. I hope this little surprise makes your day
+        feel a bit more special.
+      </p>
+
+      <p class="signature">
+        With lots of good wishes ♡
+      </p>
+
+    </div>
+  </section>
+
+
+  <!-- =================================
+       4. EIGHT PHOTO MEMORIES
+  ================================== -->
+
+  <section id="memories">
+
+    <h2 class="section-title">
+      A Few Special Memories ♡
+    </h2>
+
+    <div class="divider"></div>
+
+    <div class="gallery">
+
+      <div class="photo-card" onclick="showPhoto(this)">
+        <img src="photos/1.jpg" alt="Memory 1">
+        <div class="photo-caption">A beautiful moment ♡</div>
+      </div>
+
+      <div class="photo-card" onclick="showPhoto(this)">
+        <img src="photos/2.jpg" alt="Memory 2">
+        <div class="photo-caption">Always special ♡</div>
+      </div>
+
+      <div class="photo-card" onclick="showPhoto(this)">
+        <img src="photos/3.jpg" alt="Memory 3">
+        <div class="photo-caption">Keep smiling ♡</div>
+      </div>
+
+      <div class="photo-card" onclick="showPhoto(this)">
+        <img src="photos/4.jpg" alt="Memory 4">
+        <div class="photo-caption">A lovely memory ♡</div>
+      </div>
+
+      <div class="photo-card" onclick="showPhoto(this)">
+        <img src="photos/5.jpg" alt="Memory 5">
+        <div class="photo-caption">One of a kind ♡</div>
+      </div>
+
+      <div class="photo-card" onclick="showPhoto(this)">
+        <img src="photos/6.jpg" alt="Memory 6">
+        <div class="photo-caption">Stay wonderful ♡</div>
+      </div>
+
+      <div class="photo-card" onclick="showPhoto(this)">
+        <img src="photos/7.jpg" alt="Memory 7">
+        <div class="photo-caption">A special person ♡</div>
+      </div>
+
+      <div class="photo-card" onclick="showPhoto(this)">
+        <img src="photos/8.jpg" alt="Memory 8">
+        <div class="photo-caption">Forever remembered ♡</div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =================================
+       5. ONE COUNTER: TIME SINCE WE MET
+  ================================== -->
+
+  <section id="timeTogether">
+
+    <h2 class="section-title">
+      It's been this much time since we met ♡
+    </h2>
+
+    <div class="counter-card">
+
+      <div class="counter-grid" id="meetingCounter">
+
+        <div class="time-box">
+          <span class="time-label">Months</span>
+          <span class="time-number">0</span>
+        </div>
+
+        <div class="time-box">
+          <span class="time-label">Days</span>
+          <span class="time-number">0</span>
+        </div>
+
+        <div class="time-box">
+          <span class="time-label">Hours</span>
+          <span class="time-number">0</span>
+        </div>
+
+        <div class="time-box">
+          <span class="time-label">Minutes</span>
+          <span class="time-number">0</span>
+        </div>
+
+        <div class="time-box">
+          <span class="time-label">Seconds</span>
+          <span class="time-number">0</span>
+        </div>
+
+      </div>
+
+      <div class="counter-note">
+        Every moment becomes a beautiful memory ♡
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =================================
+       6. PERSONAL VOICE NOTE
+  ================================== -->
+
+  <section id="voice">
+
+    <h2 class="section-title">
+      A Special Voice Message ♡
+    </h2>
+
+    <div class="voice-card">
+
+      <h3>A message just for you</h3>
+
+      <p>
+        Listen whenever you want to hear it.
+      </p>
+
+      <audio controls preload="metadata">
+        <source src="voice.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+      </audio>
+
+    </div>
+  </section>
+
+
+  <!-- =================================
+       7. FINAL BIRTHDAY MESSAGE
+  ================================== -->
+
+  <div class="closing">
+
+    <h2>Happy Birthday, Mehdiya! ♡</h2>
+
+    <p>
+      May your life always be filled with happiness, love, laughter
+      <br>
+      and beautiful moments. Never stop being you.
+    </p>
+
+    <div class="divider"></div>
+
+    <p>
+      You are truly special. ♡
+    </p>
+
+  </div>
+
+  <footer>
+    Made with care, just for you.
+  </footer>
+
+</main>
+
+
+<!-- =================================
+     8. PHOTO ENLARGEMENT WINDOW
+================================== -->
+
+<div id="photoViewer" onclick="closePhoto()">
+  <img id="largePhoto" src="" alt="Enlarged memory">
+</div>
+
+
+<!-- =================================
+     9. JAVASCRIPT: WEBSITE FUNCTIONS
+================================== -->
+
+<script>
+
+/* OPEN WEBSITE AND START BACKGROUND SONG */
+
+function openWebsite() {
+
+  document.getElementById("opening").style.display = "none";
+
+  document.getElementById("mainSite").style.display = "block";
+
+  window.scrollTo(0, 0);
+
+  const song = document.getElementById("backgroundSong");
+
+  song.volume = 0.45;
+
+  song.play().then(() => {
+
+    document.getElementById("songStatus").textContent =
+      "♫ Your special song is playing ♫";
+
+  }).catch(() => {
+
+    document.getElementById("songStatus").textContent =
+      "Tap your browser's media controls if the song does not start.";
+
+  });
+
+}
+
+
+/* OPEN A PHOTO */
+
+function showPhoto(card) {
+
+  const image = card.querySelector("img");
+
+  document.getElementById("largePhoto").src = image.src;
+
+  document.getElementById("photoViewer").style.display = "flex";
+
+}
+
+
+/* CLOSE ENLARGED PHOTO */
+
+function closePhoto() {
+
+  document.getElementById("photoViewer").style.display = "none";
+
+}
+
+
+/* MEETING DATE
+   2026, 4 means May because JavaScript months start at 0.
+   This date is hidden from the website.
+*/
+
+const meetingDate = new Date(2026, 4, 5, 0, 0, 0);
+
+
+/* CALCULATE TIME SINCE MEETING DATE */
+
+function calculateTimeTogether() {
+
+  const now = new Date();
+
+  const boxes = document.querySelectorAll(
+    "#meetingCounter .time-number"
+  );
+
+  if (now < meetingDate) {
+
+    boxes.forEach(box => box.textContent = "0");
+
+    return;
+
+  }
+
+  let months =
+    (now.getFullYear() - meetingDate.getFullYear()) * 12 +
+    (now.getMonth() - meetingDate.getMonth());
+
+  let monthAnchor = new Date(meetingDate);
+
+  monthAnchor.setMonth(
+    monthAnchor.getMonth() + months
+  );
+
+  if (monthAnchor > now) {
+
+    months--;
+
+    monthAnchor = new Date(meetingDate);
+
+    monthAnchor.setMonth(
+      monthAnchor.getMonth() + months
+    );
+
+  }
+
+  let remaining = now - monthAnchor;
+
+  const days = Math.floor(remaining / 86400000);
+
+  remaining %= 86400000;
+
+  const hours = Math.floor(remaining / 3600000);
+
+  remaining %= 3600000;
+
+  const minutes = Math.floor(remaining / 60000);
+
+  remaining %= 60000;
+
+  const seconds = Math.floor(remaining / 1000);
+
+  const values = [
+    months,
+    days,
+    hours,
+    minutes,
+    seconds
+  ];
+
+  values.forEach((value, index) => {
+
+    boxes[index].textContent = value;
+
+  });
+
+}
+
+
+/* UPDATE THE COUNTER EVERY SECOND */
+
+calculateTimeTogether();
+
+setInterval(calculateTimeTogether, 1000);
+
+</script>
+
+</body>
+</html>
